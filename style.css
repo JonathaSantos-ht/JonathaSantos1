@@ -1,0 +1,259 @@
+/* ======== ESTILO REVERDECER ======== */
+body {
+  font-family: "Varela Round", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  margin: 0;
+  color: #f1f1f1;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), url('img/fundo.jpg');
+  background-color: #484848;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+.ibm-plex-mono-thin {
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 100;
+  font-style: normal;
+}
+
+.ibm-plex-mono-extralight {
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 200;
+  font-style: normal;
+}
+
+.ibm-plex-mono-light {
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.ibm-plex-mono-regular {
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.ibm-plex-mono-medium {
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.ibm-plex-mono-semibold {
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 600;
+  font-style: normal;
+}
+
+.ibm-plex-mono-bold {
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.ibm-plex-mono-thin-italic {
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 100;
+  font-style: italic;
+}
+
+.ibm-plex-mono-extralight-italic {
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 200;
+  font-style: italic;
+}
+
+.ibm-plex-mono-light-italic {
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 300;
+  font-style: italic;
+}
+
+.ibm-plex-mono-regular-italic {
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.ibm-plex-mono-medium-italic {
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 500;
+  font-style: italic;
+}
+
+.ibm-plex-mono-semibold-italic {
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 600;
+  font-style: italic;
+}
+
+.ibm-plex-mono-bold-italic {
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 700;
+  font-style: italic;
+}
+header {
+  background: rgba(0, 65, 0, 0.7 green, blue, alpha);
+  color: #e8ffe8;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 40px;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.2 green, blue, alpha);
+  z-index: 1000;
+}
+.logo { height: 80px; }
+nav ul { list-style: none; display: flex; gap: 25px; margin: 0; padding: 0; }
+nav a { color: #a3ff9b; text-decoration: none; font-weight: 600; transition: 0.3s; }
+nav a:hover { color: #76ff70; text-shadow: 0 0 8px #76ff70; }
+nav a.ativo { color: #b9ffb3; border-bottom: 2px solid #76ff70; }
+.hero { position: relative; text-align: center; overflow: hidden; }
+.banner { width: 100%; height: auto; filter: brightness(0.7); }
+.hero-text {
+  position: absolute; top: 40%; left: 50%;
+  transform: translate(-50%, -50%); color: #eaffea;
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 25px; border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,255,0,0.3);
+}
+h1, h2 { color: #9cff9c; }
+main { padding: 30px 40px; }
+section img {
+  letter-spacing: 2px;
+  width: 100%; border-radius: 10px; margin-top: 10px;
+  box-shadow: 0 0 12px rgba(0,255,0,0.2);
+}
+fieldset {
+  border: 1px solid #76ff70; border-radius: 5px;
+  margin-bottom: 20px; padding: 20px;
+  background-color: rgba(255,255,255,0.02);
+}
+label { display: block; margin: 10px 0 5px; color: #eaffea; }
+input {
+  width: 100%; padding: 10px; border: 1px solid #76ff70;
+  border-radius: 6px; background-color: #152515; color: #eaffea;
+}
+input:focus {
+  outline: none; border-color: #a3ff9b; box-shadow: 0 0 8px #76ff70;
+}
+.btn {
+  background-color: #76ff70; color: #3b4d3f; font-weight: 600;
+  padding: 12px 24px; border: none; border-radius: 6px;
+  cursor: pointer; transition: 0.3s;
+  text-decoration: none; display: incline-block;;
+}
+.btn:hover { background-color: #9cff9c; box-shadow: 0 0 10px #76ff70; }
+footer {
+  text-align: center; background-color: #183c18; color: #b9ffb3;
+  padding: 12px; margin-top: 50px; box-shadow: inset 0 2px 6px rgba(0,0,0,0.5);
+}
+/* ======== ESTILO RESPONSIVO ======== */
+:root{
+  --space-xs: 8px; --space-sm: 12px; --space-md: 20px; --space-lg: 32px; --space-xl: 48px;
+}
+.container {
+  width: 100%;
+  max-width: 1120px;
+  margin-inline: auto;
+  padding-inline: var(--space-md);
+}
+
+/* Tipografia fluida (clamp) para títulos e corpo */
+h1 { font-size: clamp(1.6rem, 3vw + 1rem, 3rem); line-height: 1.1; }
+h2 { font-size: clamp(1.2rem, 2.2vw + .6rem, 2rem); line-height: 1.2; }
+body { font-size: clamp(0.95rem, 1vw + .6rem, 1.05rem); }
+
+/* Header & Navegação: compactar em telas estreitas */
+header { flex-wrap: wrap; gap: var(--space-sm); }
+.logo { height: clamp(52px, 6vw, 72px); }
+nav ul { flex-wrap: wrap; gap: var(--space-sm); }
+
+/* Hero: garante legibilidade e crop inteligente */
+.hero-text { width: min(92%, 820px); padding: clamp(14px, 2vw, 28px); }
+.banner { object-fit: cover; max-height: 62vh; }
+
+/* Cards de projetos em grid responsivo */
+.projetos {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-lg);
+}
+.projetos article img { width: 100%; height: auto; display: block; }
+
+/* Aside (doações) empilha abaixo no mobile */
+.doacoes { margin-top: var(--space-xl); }
+
+/* Formulários: toque-friendly */
+input { font-size: 1rem; padding: 12px; }
+fieldset { padding: var(--space-md); }
+
+/* Botões: área de toque e feedback */
+.btn { padding: 14px 22px; }
+
+/* 360px+: micro-ajustes para telas muito pequenas */
+@media (max-width: 359.98px){
+  nav a { font-size: 0.95rem; }
+  .hero-text { top: 45%; }
+}
+
+/* 480px+ */
+@media (min-width: 480px){
+  .projetos { grid-template-columns: 1fr; }
+}
+
+/* 576px+ */
+@media (min-width: 576px){
+  main { padding: 28px clamp(20px, 4vw, 40px); }
+  .hero-text { top: 42%; }
+}
+
+/* 768px+ (tablet) */
+@media (min-width: 768px){
+  nav ul { gap: 28px; }
+  .projetos { grid-template-columns: repeat(2, 1fr); }
+  .doacoes { margin-top: 0; }
+  .banner { max-height: 68vh; }
+  fieldset { padding: var(--space-lg); }
+}
+
+/* 992px+ (laptop) */
+@media (min-width: 992px){
+  header { padding: 14px 48px; }
+  main   { padding: 40px 48px; }
+  .hero-text { top: 40%; }
+  .projetos { grid-template-columns: repeat(3, 1fr); }
+}
+
+/* 1200px+ (desktop) */
+@media (min-width: 1200px){
+  .container { max-width: 1200px; }
+  .hero-text { width: min(80%, 900px); }
+}
+
+/* 1600px+ (telas amplas/4K) */
+@media (min-width: 1600px){
+  .container { max-width: 1400px; }
+  body { font-size: 1.1rem; }
+  .banner { max-height: 72vh; }
+}
+
+/* Respeita usuários que preferem menos movimento */
+@media (prefers-reduced-motion: reduce){
+  * { animation: none !important; transition: none !important; }
+}
+
+/* Melhora foco por teclado em qualquer breakpoint */
+:focus-visible {
+  outline: 3px solid #9cff9c;
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+/* Imagens sempre fluidas por padrão */
+img { max-width: 100%; height: auto; }
+
+/* Utilitários */
+.hide-sm { display: none; }
+@media (min-width: 768px){ .hide-sm { display: initial; } }
